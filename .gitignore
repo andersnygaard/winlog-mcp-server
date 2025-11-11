@@ -1,0 +1,9 @@
+node_modules/
+*.log
+events.json
+*.evtx
+.DS_Store
+.env
+temp_*.ps1
+
+

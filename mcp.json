@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "windows-logs": {
+      "command": "node",
+      "args": ["mcp-server.js"],
+      "cwd": "."
+    }
+  }
+}
+
